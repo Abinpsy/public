@@ -224,9 +224,11 @@
   }
 
   // ---------------------------------------------------------------
-  // 2. MAIN SCRIPT (Namespaced)
+  // Namespaced for smoothness
   // ---------------------------------------------------------------
-
+  
+  // MAIN SCRIPT
+  
   // Utilities
   const _alnp_$ = (s) => document.querySelector(s);
   const _alnp_$$ = (s) => Array.from(document.querySelectorAll(s));
@@ -813,7 +815,7 @@
   }
 
   // ---------------------------------------------------------------
-  // 3. START THE PET
+  // Stabilized by ChatGPT5 - START THE PET 
   // ---------------------------------------------------------------
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', _alnp_bootstrap);
